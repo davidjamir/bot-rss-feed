@@ -34,7 +34,7 @@ function shouldCreatePost(item) {
   const title = (item.title || "").trim();
 
   if (!link) return false;
-  if (!title || title.length < 15) return false;
+  if (!title || title.length < 25) return false;
 
   return true;
 }
