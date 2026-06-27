@@ -41,6 +41,8 @@ function buildResponsePublishToTelegram({
 function buildResponseSitesToTelegram({
   status,
   site,
+  chatId,
+  chatName,
   targets = [],
   title,
   text,
@@ -61,6 +63,7 @@ function buildResponseSitesToTelegram({
   parts.push(`<b>${header}</b>`);
   parts.push(`<b>${_title}</b>`);
   if (_topic) parts.push(`Topic: ${_topic}`);
+  if (chatId) parts.push(`Chat: ${chatId} ${chatName}`);
   if (_site) parts.push(`Website: ${_site}`);
   if (timeBangkok) parts.push(`<i>🕒 ${timeBangkok}</i>`);
   if (timeNewyork) parts.push(`<i>🕒 ${timeNewyork}</i>`);
